@@ -1,0 +1,9 @@
+MODELS:
+IBM Granite from HuggingFace
+
+
+TOOLS:
+INTERFACE: streamlit
+PDF EXTRACTION: PyMuPDF
+TEXT-TO-SPEECH: pyttsx3
+OFFLINE INDEXING: FAISS
